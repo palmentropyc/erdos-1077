@@ -1,0 +1,7 @@
+ok   procedure of Theorem 1: 195 runs, 59 of them with a tight set; kinds {'K_(a,n-a)': 35, 'clique': 35, 'random': 35, 'cliques of different sizes': 35, 'power law': 35, 'levels': 20}; smallest |H|/min(K n^a, n^((1+a)/2)) = 1.04
+ok   step 1 on 200 graphs: number of steps before the first tight set (-1: none appears) {0: 63, 1: 74, 2: 63}
+ok   control: with a larger minimum degree than the graph has, the same test fails
+ok   minimal tight sets: equality |X| = K|N(X)| and a complete star cover, against all subsets, 3000 small graphs (1362 without tight set)
+ok   control: wrong outputs are rejected: ['not a subgraph', 'not balanced', 'too few vertices', 'too few edges']
+ok   control: a repeated cover and a wrong capacity are rejected
+check_covers: all ok (21 s)
